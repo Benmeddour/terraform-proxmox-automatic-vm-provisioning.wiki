@@ -14,6 +14,8 @@
 
 **Terraform** is an open-source Infrastructure as Code (IaC) tool developed by HashiCorp that enables you to define, provision, and manage cloud and on-premises infrastructure using a declarative configuration language called **HashiCorp Configuration Language (HCL)**.
 
+> For more information about declarative languages, see: [Imperative vs Declarative Programming](https://github.com/Benmeddour/terraform-proxmox-automatic-vm-provisioning/wiki/Imperative-vs-Declarative-Programming)
+
 ### Key Characteristics:
 
 - **Declarative**: You describe the desired end state, not the steps to get there
